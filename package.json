@@ -4,6 +4,9 @@
   "license": "Apache-2.0",
   "description": "The Cinatra Drupal authoring assistant — drafts, structures, and publishes Drupal content against a connected Drupal site.",
   "type": "module",
+  "scripts": {
+    "test": "sh -c 'node --test' --"
+  },
   "files": [
     "cinatra"
   ],
